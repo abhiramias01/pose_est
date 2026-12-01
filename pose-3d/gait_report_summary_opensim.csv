@@ -1,0 +1,7 @@
+Parameter,Unit,Left_mean,Left_sd,Left_n,Right_mean,Right_sd,Right_n,Overall_mean,Overall_sd,Overall_n
+Hip Flexion (peak),deg,33.656,1.1122,12,29.2359,0.9641,11,31.542,2.4774,23
+Hip Extension (peak),deg,12.6442,1.9115,12,10.2004,1.5279,11,11.4754,2.1086,23
+Knee Flexion (peak),deg,51.2825,3.9271,12,53.5168,1.8784,11,52.3511,3.2584,23
+Knee Extension (min flexion; <0 = hyperextension),deg,0.0,0.0,12,0.112,0.2493,11,0.0536,0.1775,23
+Ankle Dorsiflexion (peak),deg,23.1694,2.9278,12,22.1002,1.4772,11,22.658,2.3614,23
+Ankle Plantarflexion (peak),deg,26.8123,4.8796,12,21.7531,4.7882,11,24.3927,5.3855,23

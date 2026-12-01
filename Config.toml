@@ -1,0 +1,36 @@
+[project]
+project_dir = "."
+video_dir = "videos"
+frame_rate = 60
+multi_person = false
+
+[pose]
+pose_model = "HALPE_26"
+mode = "lightweight"
+device = "CUDA"
+overwrite_pose = true
+display_detection = false
+save_video = 'none'
+det_frequency = 10
+
+[calibration]
+calibration_type = "toml"
+calib_file = "Calibration/Calib.toml"
+
+[triangulation]
+reestim_error_threshold_px = 20
+min_cameras_for_triangulation = 2
+interp_if_blanks_less_than = 5
+show_graphs = false
+
+[filtering]
+type = "butterworth"
+order = 4
+cut_off_frequency = 6
+display_figures = false
+save_filt_plots = false
+make_c3d = false
+
+[kinematics]
+use_augmentation = false
+use_simple_model = true

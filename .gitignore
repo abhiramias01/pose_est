@@ -1,0 +1,29 @@
+# Video files
+*.3gp
+*.avi
+*.flv
+*.m4v
+*.mkv
+*.mov
+*.mp4
+*.mpeg
+*.mpg
+*.mts
+*.m2ts
+*.webm
+*.wmv
+
+# Image files
+*.avif
+*.bmp
+*.gif
+*.heic
+*.heif
+*.ico
+*.jpeg
+*.jpg
+*.png
+*.svg
+*.tif
+*.tiff
+*.webp

@@ -1,0 +1,20 @@
+Parameter,Unit,Left_mean,Left_sd,Left_n,Right_mean,Right_sd,Right_n,Overall_mean,Overall_sd,Overall_n,Source
+Cadence,steps/min,83.4151,1.2615,12,83.2103,1.2536,11,83.3172,1.2333,23,keypoints
+Step Time,s,0.7278,0.0148,12,0.7136,0.0208,11,0.721,0.0189,23,keypoints
+Stride Time,s,1.4389,0.0217,12,1.4424,0.0216,11,1.4406,0.0212,23,keypoints
+Stance Phase,% of cycle,68.1535,1.5309,12,63.4308,1.8976,11,65.8948,2.9371,23,keypoints
+Swing Phase,% of cycle,31.8465,1.5309,12,36.5692,1.8976,11,34.1052,2.9371,23,keypoints
+Initial Double Support,% of cycle,12.9277,2.2025,11,18.4815,1.4412,11,15.7046,3.3731,22,keypoints
+Terminal Double Support,% of cycle,18.7383,1.7473,12,12.9009,2.11,11,15.9465,3.5269,23,keypoints
+Single Support,% of cycle,36.5947,1.6103,11,32.0484,1.7132,11,34.3216,2.8365,22,keypoints
+Step Length,m,0.5713,0.0149,12,0.557,0.0172,11,0.5645,0.0173,23,keypoints
+Stride Length,m,1.1277,0.0225,12,1.1293,0.0166,11,1.1285,0.0195,23,keypoints
+Step Width,m,0.0973,0.0084,12,0.1066,0.0082,11,0.1017,0.0094,23,keypoints
+Foot Rotation Angle (+ = outward),deg,11.0196,3.745,12,-0.8444,2.9169,11,5.3455,6.8992,23,keypoints
+Walking Velocity,km/h,2.8218,0.0565,12,2.8189,0.0494,11,2.8204,0.052,23,keypoints
+Hip Flexion (peak),deg,33.656,1.1122,12,29.2359,0.9641,11,31.542,2.4774,23,OpenSim
+Hip Extension (peak),deg,12.6442,1.9115,12,10.2004,1.5279,11,11.4754,2.1086,23,OpenSim
+Knee Flexion (peak),deg,51.2825,3.9271,12,53.5168,1.8784,11,52.3511,3.2584,23,OpenSim
+Knee Extension (min flexion; <0 = hyperextension),deg,0.0,0.0,12,0.112,0.2493,11,0.0536,0.1775,23,OpenSim
+Ankle Dorsiflexion (peak),deg,23.1694,2.9278,12,22.1002,1.4772,11,22.658,2.3614,23,OpenSim
+Ankle Plantarflexion (peak),deg,26.8123,4.8796,12,21.7531,4.7882,11,24.3927,5.3855,23,OpenSim
